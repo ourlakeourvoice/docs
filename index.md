@@ -397,3 +397,64 @@ New Life / Howison
 * **Seligman, Edwin R.A. & Adams, Henry Carter** (Columbia 1879 & Iowa/Hopkins) | German-Jewish & Congregationalist | Seligman: son of Civil War banker Joseph Seligman; Adams: Hopkins 1st Ph.D. (1878) | **Berlin & Heidelberg Study (1878–82)**; **Ethical Culture Pres. (Seligman)**; AEA Co-Founders | Seligman: co-architected **16th Amendment federal income tax** & Fed; Adams: ICC Chief Statistician | Ch. 2, 7, 10, 13  
 * **Burgess, John W. & Freund, Ernst** (Amherst 1867 & Heidelberg 1884) | Southern Unionist & German-Jewish | Burgess: mentored Theodore Roosevelt & Nicholas Murray Butler at Columbia | **Göttingen/Leipzig/Berlin (Burgess)**; **Heidelberg J.U.D. (Freund)** | Burgess: founded Columbia School of Political Science; Freund: pioneered U.S. administrative law | Ch. 2, 11, 13  
   
+flowchart TD
+    %% Styling
+    classDef tier0 fill:#1e293b,stroke:#0f172a,color:#f8fafc,font-weight:bold
+    classDef stream fill:#f8fafc,stroke:#0f4c81,color:#0f172a
+    classDef synth fill:#7f1d1d,stroke:#450a0a,color:#ffffff,font-weight:bold
+
+    T0["<b>TIER 0: CAMPUS SCOUTING GRID &amp; CLANDESTINE VANGUARD (1906–1913)</b><br/>• Harvard Menorah Society (1906: Horace Kallen &amp; Henry Hurwitz) → 62+ campuses + The Menorah Journal (1915, funded by Jacob Schiff &amp; Irving Lehman)<br/>• Sub-Rosa Feeder Cells: Nathan C. House (DeWitt Clinton H.S., NYC) &amp; Israel N. Thurman (Harvard-trained NY Attorney recruiting young bar)<br/>• <b>THE PARUSHIM (Aug–Nov 1913)</b>: Horace Kallen ('Scribe') &amp; Louis D. Brandeis ('Patron') — PBK / Skull &amp; Bones Oath Model ('Education &amp; Infection')<br/>• Senior/Regional Anchors: Richard Gottheil (Columbia/NYPL), Dr. I.J. Biskind (Cleveland), Oscar S. Straus (PBK Senate), Mrs. Maurice Léon (NY)"]:::tier0
+
+    T0 --> S1
+    T0 --> S2
+    T0 --> S3
+    T0 --> S4
+    T0 --> S5
+
+    subgraph S1 ["1. DOMESTIC LAW &amp; FINANCE"]
+        direction TB
+        L1["<b>Brandeis Brief &amp; Fed/FTC (1908–14)</b><br/>• Muller v. Oregon (sociological data)<br/>• 'Regulated Competition' framework<br/>• 1913 Gov-Appointed Fed Board &amp; FTC"]:::stream
+        L2["<b>Hull House → Juvenile Court (Mack)</b><br/>• 1st Juvenile Court (1899/1904): replaces<br/>  due process with social workers<br/>• WWI War Risk Insurance Act (VA/SSA)"]:::stream
+        L3["<b>Frankfurter Switchboard (1916–39)</b><br/>• Secret Brandeis retainer (1916–39)<br/>• Ben V. Cohen (PBK 1913): SEC Acts<br/>  (1933/34), PUHCA (1935), Lend-Lease<br/>• 'Happy Hot Dogs': Acheson, Hiss,<br/>  David Lilienthal, Nathan Witt"]:::stream
+        L1 ~~~ L2 ~~~ L3
+    end
+
+    subgraph S2 ["2. PROPAGANDA &amp; HOLLYWOOD"]
+        direction TB
+        H1["<b>Demolition of Hardware Trust</b><br/>• Brandeis SCOTUS opinion in MPPC v.<br/>  Universal Film (1917) ends Edison<br/>  patent trust; enables studio cartels"]:::stream
+        H2["<b>WWI CPI &amp; Kuhn, Loeb / MI6 Merger</b><br/>• Walter Lippmann (Menorah/House of<br/>  Truth) &amp; Edw. Bernays run CPI media<br/>• Otto Kahn (Kuhn, Loeb): \$10M for<br/>  Paramount (1919) + MI6 Chief Sir<br/>  William Wiseman on Paramount Bd."]:::stream
+        H3["<b>Goldman Sachs &amp; Cultural Pipeline</b><br/>• Waddill Catchings (Goldman Sachs /<br/>  Road to Plenty) backs Warner Bros.<br/>  &amp; Vitaphone w/ AT&amp;T (1925–27)<br/>• Menorah Journal → NY Intellectuals"]:::stream
+        H1 ~~~ H2 ~~~ H3
+    end
+
+    subgraph S3 ["3. PEDAGOGY &amp; SCIENCE"]
+        direction TB
+        P1["<b>Cultural Pluralism &amp; New School</b><br/>• Horace Kallen coins 'cultural pluralism'<br/>  (1915) to lock in bloc governance<br/>• Co-founds New School (1919) w/ Dewey"]:::stream
+        P2["<b>Teachers College &amp; Jerusalem</b><br/>• Isaac L. Kandel: Columbia Teachers<br/>  College &amp; Carnegie Yearbook (1924–44)<br/>• Alexander Dushkin ('Benderly Boy' →<br/>  NY/Chicago → Hebrew Univ. Ed., 1935)"]:::stream
+        P3["<b>Wall Street → Manhattan Project</b><br/>• Alexander Sachs (Columbia recruit →<br/>  Lehman Bros. VP → NRA Planning)<br/>• Oct 11, 1939: Delivers Einstein–Szilard<br/>  letter to FDR → Manhattan Project"]:::stream
+        P1 ~~~ P2 ~~~ P3
+    end
+
+    subgraph S4 ["4. MANDATE MONOPOLIES"]
+        direction TB
+        M1["<b>ZOA &amp; Hadassah Grid (1912–21)</b><br/>• Brandeis off-bench command via Mack<br/>  (ZOA Pres. 1918–21) &amp; Jacob de Haas<br/>• Henrietta Szold &amp; Dr. I.J. Biskind:<br/>  Hadassah hospital &amp; Youth Aliyah grid"]:::stream
+        M2["<b>Palestine Economic Corp. (1926)</b><br/>• Led by Robert Szold, Bernard Flexner,<br/>  Brandeis (\$750k) &amp; Felix Warburg<br/>• London board w/ Lord Mond (ICI)"]:::stream
+        M3["<b>70–75 Yr Resource Concessions</b><br/>• Pinhas Rutenberg: Palestine Electric<br/>  Corp. (70-yr Jordan/Yarmuk hydro)<br/>• Moshe Novomeysky: Palestine Potash<br/>  Ltd. (75-yr Dead Sea mineral monopoly)"]:::stream
+        M1 ~~~ M2 ~~~ M3
+    end
+
+    subgraph S5 ["5. DIPLOMACY &amp; UNITED NATIONS"]
+        direction TB
+        U1["<b>The Inquiry &amp; Balfour Decl. (1917–19)</b><br/>• Lippmann, Frankfurter, Brandeis, Wise<br/>  &amp; Sir William Wiseman (MI6) edit Oct.<br/>  1917 Balfour Decl.; 1919 Paris Conf."]:::stream
+        U2["<b>1922 League of Nations Mandate</b><br/>• Ben V. Cohen &amp; Felix Frankfurter<br/>  co-draft Mandate legal text in Paris/<br/>  London (1919–1921)"]:::stream
+        U3["<b>1945 UN Charter &amp; 1947 UNSCOP</b><br/>• Ben V. Cohen (State Dept. Counselor):<br/>  Dumbarton Oaks &amp; San Francisco drafter<br/>• UN Art. 80 ('Palestine Clause'): Wise<br/>  lobby vs. PBK Sen. V. Gildersleeve<br/>• Kallen &amp; Kandel → Early UNESCO"]:::stream
+        U1 ~~~ U2 ~~~ U3
+    end
+
+    S1 --> SYNTH
+    S2 --> SYNTH
+    S3 --> SYNTH
+    S4 --> SYNTH
+    S5 --> SYNTH
+
+    SYNTH["<b>1918–1948 SYNTHESIS: CONVERGENCE OF VANGUARD, WALL STREET, MEDIA &amp; INTERNATIONAL GOVERNANCE</b><br/>Secret Parushim rituals dissolve (1918–1921) as initiates merge with Kuhn, Loeb / Goldman Sachs capital &amp; British intelligence across<br/>SCOTUS, Federal Commissions, Hollywood Studios, Columbia Teachers College, Mandate Concessions &amp; the United Nations."]:::synth
